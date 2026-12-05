@@ -666,7 +666,7 @@
         "uuid": "acff5afc-a1a6-47d3-951e-517df1757e1c"
       }
     ],
-    "used_designators": "H1-4,SW1-2,L1,Q1-6,F1,U1-5,Y1-2,#PWR1-36,#PWR40-43,#PWR46-47,R1-14,R22-25,C1-16,C18-23,J1-13,J15-20",
+    "used_designators": "F1,K1-4,U1-11,4.7uF1,SW1-2,C1-18,C24-25,Q1-4,D1-2,Y1,#PWR1-62,L1,R1-21,J1-15,J19-20,1kR1",
     "variants": []
   },
   "sheets": [
