@@ -3794,7 +3794,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "25c263eb-3472-4fd9-92b8-984e8f2b361d")
-		(at 163.325 101.825 -90)
+		(at 160.92 101.5 90)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J19"
@@ -3854,44 +3854,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.38 6.46)
-			(end 1.38 6.46)
+			(start -1.38 -1.38)
+			(end 0 -1.38)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "613c8eb0-3ad9-4fc5-9aa9-7213a8fd80d7")
-		)
-		(fp_line
-			(start -1.38 1.27)
-			(end -1.38 6.46)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "107a72c8-2ffb-42e6-bde0-408a28b51627")
-		)
-		(fp_line
-			(start -1.38 1.27)
-			(end 1.38 1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2c09fbda-eecc-4591-8b2b-8167b3af7607")
-		)
-		(fp_line
-			(start 1.38 1.27)
-			(end 1.38 6.46)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2c335e31-076a-408b-9647-4e14fc4ebf7b")
+			(uuid "57ce1d5c-4cd5-461c-b822-23afcd136fa5")
 		)
 		(fp_line
 			(start -1.38 0)
@@ -3904,14 +3874,44 @@
 			(uuid "8c461803-31e6-42f0-8b65-9d8e95cef516")
 		)
 		(fp_line
-			(start -1.38 -1.38)
-			(end 0 -1.38)
+			(start 1.38 1.27)
+			(end 1.38 6.46)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "57ce1d5c-4cd5-461c-b822-23afcd136fa5")
+			(uuid "2c335e31-076a-408b-9647-4e14fc4ebf7b")
+		)
+		(fp_line
+			(start -1.38 1.27)
+			(end 1.38 1.27)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2c09fbda-eecc-4591-8b2b-8167b3af7607")
+		)
+		(fp_line
+			(start -1.38 1.27)
+			(end -1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "107a72c8-2ffb-42e6-bde0-408a28b51627")
+		)
+		(fp_line
+			(start -1.38 6.46)
+			(end 1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "613c8eb0-3ad9-4fc5-9aa9-7213a8fd80d7")
 		)
 		(fp_rect
 			(start -1.77 -1.77)
@@ -3925,34 +3925,14 @@
 			(uuid "89d82cbc-22aa-4651-81aa-945101f25812")
 		)
 		(fp_line
-			(start -1.27 6.35)
-			(end -1.27 -0.635)
+			(start 1.27 -1.27)
+			(end 1.27 6.35)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "b85a4078-aa01-4eeb-bd25-67277b81ddda")
-		)
-		(fp_line
-			(start 1.27 6.35)
-			(end -1.27 6.35)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "7f137ed2-0259-4750-93cd-6f66a6b7ff81")
-		)
-		(fp_line
-			(start -1.27 -0.635)
-			(end -0.635 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "ce157238-cd28-44aa-874f-478b7ebc672f")
+			(uuid "d16dd819-6ded-495e-9128-6d0ce9c0744b")
 		)
 		(fp_line
 			(start -0.635 -1.27)
@@ -3965,14 +3945,34 @@
 			(uuid "fd5e5ebe-cfe9-4826-92ea-3e689e2f7f1a")
 		)
 		(fp_line
-			(start 1.27 -1.27)
-			(end 1.27 6.35)
+			(start -1.27 -0.635)
+			(end -0.635 -1.27)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d16dd819-6ded-495e-9128-6d0ce9c0744b")
+			(uuid "ce157238-cd28-44aa-874f-478b7ebc672f")
+		)
+		(fp_line
+			(start 1.27 6.35)
+			(end -1.27 6.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7f137ed2-0259-4750-93cd-6f66a6b7ff81")
+		)
+		(fp_line
+			(start -1.27 6.35)
+			(end -1.27 -0.635)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b85a4078-aa01-4eeb-bd25-67277b81ddda")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 2.54 90)
@@ -3986,7 +3986,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0 270)
+			(at 0 0 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -3997,7 +3997,7 @@
 			(uuid "5f0d7c2a-2f63-4584-ba75-0165335877c1")
 		)
 		(pad "2" thru_hole circle
-			(at 0 2.54 270)
+			(at 0 2.54 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -4008,7 +4008,7 @@
 			(uuid "75546a31-53a2-4145-9163-2b4a097502a2")
 		)
 		(pad "3" thru_hole circle
-			(at 0 5.08 270)
+			(at 0 5.08 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -31058,36 +31058,12 @@
 		(uuid "9a82a2e8-f9c1-4b95-a7dc-13c0d7dbe2a4")
 	)
 	(segment
-		(start 145.975 105.225)
-		(end 145.775 105.025)
-		(width 0.15)
-		(layer "In2.Cu")
-		(net "/BCLK")
-		(uuid "1cf5e77f-cc19-47e9-8d67-245855d785b7")
-	)
-	(segment
 		(start 145.725 116.8)
 		(end 145.725 105.775)
 		(width 0.15)
 		(layer "In2.Cu")
 		(net "/BCLK")
-		(uuid "31aabd17-f070-44ea-81f1-b1d17c511ee1")
-	)
-	(segment
-		(start 144.475 118.05)
-		(end 145.725 116.8)
-		(width 0.15)
-		(layer "In2.Cu")
-		(net "/BCLK")
-		(uuid "3cc251ef-4366-41e2-abc8-56c8901ab775")
-	)
-	(segment
-		(start 144.475 125.675)
-		(end 144.475 118.05)
-		(width 0.15)
-		(layer "In2.Cu")
-		(net "/BCLK")
-		(uuid "a6da842a-3f91-4276-b813-0bd6bdf2bb8f")
+		(uuid "01283a80-8245-4f4e-912e-8baed7dee0a2")
 	)
 	(segment
 		(start 145.725 105.775)
@@ -31095,7 +31071,15 @@
 		(width 0.15)
 		(layer "In2.Cu")
 		(net "/BCLK")
-		(uuid "eb3675ee-8e79-43a8-844c-d9bcdf33ee4c")
+		(uuid "5263a29b-3d63-4662-bf71-b34e5569d460")
+	)
+	(segment
+		(start 144.475 118.05)
+		(end 145.725 116.8)
+		(width 0.15)
+		(layer "In2.Cu")
+		(net "/BCLK")
+		(uuid "76e90700-bc93-4b34-a4f5-17a3a4efa990")
 	)
 	(segment
 		(start 145.975 105.525)
@@ -31103,7 +31087,23 @@
 		(width 0.15)
 		(layer "In2.Cu")
 		(net "/BCLK")
-		(uuid "ef1994d4-aa38-4dc8-8acf-c28a7b87f4a5")
+		(uuid "d387b323-05c5-4dfc-adef-1ae889e649ea")
+	)
+	(segment
+		(start 144.475 125.675)
+		(end 144.475 118.05)
+		(width 0.15)
+		(layer "In2.Cu")
+		(net "/BCLK")
+		(uuid "e7608130-40c9-4b1f-a893-523a9dbda8c5")
+	)
+	(segment
+		(start 145.975 105.225)
+		(end 145.775 105.025)
+		(width 0.15)
+		(layer "In2.Cu")
+		(net "/BCLK")
+		(uuid "e90a9294-f811-42b7-9684-8e1342a16053")
 	)
 	(segment
 		(start 129.575 130.11)
