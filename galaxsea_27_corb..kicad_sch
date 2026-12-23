@@ -12081,6 +12081,16 @@
 		)
 		(uuid "059c40de-ea02-4c12-8b2d-b8a98b9ce90e")
 	)
+	(label "ESC3_PWM+"
+		(at 373.38 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09dd5009-6075-4a43-b905-6363afa77c8c")
+	)
 	(label "ESC4_PWM+"
 		(at 99.06 91.44 180)
 		(effects
@@ -12721,6 +12731,16 @@
 		)
 		(uuid "7fe6305d-8ac6-46fd-be11-3ba9ceba3df3")
 	)
+	(label "ESC2_PWM+"
+		(at 373.38 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "80ab81b4-7af1-40cb-b576-73797987f218")
+	)
 	(label "BIGDIH+"
 		(at 180.34 179.07 270)
 		(effects
@@ -12910,16 +12930,6 @@
 			(justify left bottom)
 		)
 		(uuid "aeaeb263-1434-481c-bc3d-398bd966eb74")
-	)
-	(label "ESC2_PWM+"
-		(at 373.38 213.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aef0970f-f877-4ad6-b674-9e3b27088583")
 	)
 	(label "ESC3_PWM+"
 		(at 44.45 88.9 180)
@@ -13230,16 +13240,6 @@
 			(justify right bottom)
 		)
 		(uuid "f4c081f3-bf80-4cb7-b4d2-c99399db2de9")
-	)
-	(label "ESC3_PWM+"
-		(at 373.38 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f988fbee-2ee1-4ce6-8b0d-4b4c93480fc6")
 	)
 	(label "FRSKY_SBUS"
 		(at 322.58 205.74 180)
